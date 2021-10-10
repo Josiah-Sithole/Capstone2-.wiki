@@ -19,15 +19,15 @@ This project is a functional shopping cart created using Html, CSS and JavaScrip
 
    **adding JavaScript to Html and CSS brings a much more functional webpage that is user friendly than a static one. 
    **So the webpage was created using;
-       *HTML* 
-       *CSS*
-       *JavaScript*
+       *HTML 
+       *CSS
+       *JavaScript
    
 ## Installation
 
-  *Step 1 - Clone the repo*
-  *Step 2 - should have a text editor installed first*
-  *Step 3 - Should not rename files and all files should have their extensions checked* 
+  *Step 1 - Clone the repo
+  *Step 2 - should have a text editor installed first
+  *Step 3 - Should not rename files and all files should have their extensions checked
   
 ## Usage
  
