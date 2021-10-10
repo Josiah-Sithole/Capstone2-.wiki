@@ -34,10 +34,10 @@ This project is a functional shopping cart created using Html, CSS and JavaScrip
   *With the screenshots with shopping cart shows how the webpage navigates from the home page up until to the point the get coupon generates the code
   *The screenshots help in providing the visual graphic before the actual code is used by anyone.
      **Screenshot in action
-     **![First step: Home Page](./image/homepage.jpg)
-     **![Second Step: Cart Section](./image/cartSection.jpg)
-     **![Third Step: Confirm Order Clicked](./image/confirmOrder.jpg)
-     **![Fourth Step: Coupon Code generated](./image/coupon.jpg)
+     **![First step: Home Page](./images/homepage.jpg)
+     **![Second Step: Cart Section](./images/cartSection.jpg)
+     **![Third Step: Confirm Order Clicked](./images/confirmOrder.jpg)
+     **![Fourth Step: Coupon Code generated](./images/coupon.jpg)
      
  ## Contact
 
