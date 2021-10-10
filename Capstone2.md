@@ -36,7 +36,7 @@ This project is a functional shopping cart created using Html, CSS and JavaScrip
      **Screenshot in action
      **![First step: Home Page](https://github.com/Josiah-Sithole/Capstone2-/blob/main/images/homepage.jpeg)
      **![Second Step: Cart Section](https://github.com/Josiah-Sithole/Capstone2-/blob/main/images/cartSection.jpg)
-     **![Third Step: Confirm Order Clicked](./images/confirmOrder.jpg)
+     **![Third Step: Confirm Order Clicked](https://github.com/Josiah-Sithole/Capstone2-/blob/main/images/confirmOrder.jpg)
      **![Fourth Step: Coupon Code generated](./images/coupon.jpg)
      
  ## Contact
