@@ -33,22 +33,31 @@ This project is a functional shopping cart created using Html, CSS and JavaScrip
  
   * With the screenshots with shopping cart shows how the webpage navigates from the home page up until to the point the get coupon generates the code
   * The screenshots help in providing the visual graphic before the actual code is used by anyone.
-     * Screenshot in action
+     ### Screenshot in action
+     #### Home Page
      * ![First step: Home Page](https://github.com/Josiah-Sithole/Capstone2-/blob/main/images/homepage.jpeg)
+     #### Cart Section
      * ![Second Step: Cart Section](https://github.com/Josiah-Sithole/Capstone2-/blob/main/images/cartSection.jpg)
+     #### Confirm Order
      * ![Third Step: Confirm Order Clicked](https://github.com/Josiah-Sithole/Capstone2-/blob/main/images/confirmOrder.jpg)
+     #### Coupon
      * ![Fourth Step: Coupon Code generated](https://github.com/Josiah-Sithole/Capstone2-/blob/main/images/coupon.jpeg)
      
  ## Contact
 
      * [Email](sitholejosiah7@gmail.com)
+
      * [Phone number](+27603191619)
     
  ## Reference
 
     * This project was created using information from varies of sources and their links will be provided below:
-     [Bootstrap](https://getbootstrap.com/docs/5.1/getting-started/introduction/).
-     [w3School](https://www.w3schools.com/js/).
-     [YouTube Tutorial](https://www.youtube.com/watch?v=023Psne_-_4&t=1500s).
-     [Font Awesome](https://fontawesome.com/).
-     [Pinterest Images](https://za.pinterest.com/). 
+     [Bootstrap](https://getbootstrap.com/docs/5.1/getting-started/introduction/)
+     
+     [w3School](https://www.w3schools.com/js/)
+
+     [YouTube Tutorial](https://www.youtube.com/watch?v=023Psne_-_4&t=1500s)
+
+     [Font Awesome](https://fontawesome.com/)
+
+     [Pinterest Images](https://za.pinterest.com/)
